@@ -17,9 +17,9 @@
 - Launch a side business (perfumes 💐).  
 
 ## 📫 Connect with Me
-- [LinkedIn](your-linkedin-profile)
-- [X Twitter]()
-- [Instagram](your-ig-link)
+- [LinkedIn](https://www.linkedin.com/in/faroq-atanda-31a77b380/)
+- [X Twitter](https://x.com/FaroqDev)
+- [Instagram](https://www.instagram.com/faroq_dev/)
 - [Email](mailto:faruqatanda01@gmail.com)
 
 ---
