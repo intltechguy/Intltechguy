@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Hi, I’m Faroq Atanda  
 
-<!--
-**intltechguy/Intltechguy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Passionate about coding, design, and freelancing.  
+🌱 Currently learning **JavaScript** and **Wix Website Design**.  
+🚀 Exploring freelancing opportunities on **Fiverr & Upwork**.  
+🤝 Open to collaborations with other developers worldwide.  
 
-Here are some ideas to get you started:
+## 🔧 Skills & Tools
+- HTML, CSS, JavaScript (in progress)  
+- Wix Website Design  
+- Basic UI/Design tools (Canva, Figma)  
+- GitHub for version control  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Goals for 2025
+- Build real-world projects and share them here.  
+- Grow as a developer + freelancer.  
+- Launch a side business (perfumes 💐).  
+
+## 📫 Connect with Me
+- [LinkedIn](your-linkedin-profile)
+- [X Twitter]()
+- [Instagram](your-ig-link)
+- [Email](mailto:faruqatanda01@gmail.com)
+
+---
+✨ *“Passion with discipline turns dreams into reality.”*
